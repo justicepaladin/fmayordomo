@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { INICIO_RELACION } from '../utils/dates';
+import './LovePage.base.css';
 import './LovePage.css';
 
 function LovePage() {
